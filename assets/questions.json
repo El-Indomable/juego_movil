@@ -1,0 +1,11 @@
+[
+  {"categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 12 + 15?", "opciones": ["25", "27", "29", "30"], "correcta": 1},
+  {"categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cual es el valor de Pi aproximado?", "opciones": ["3.12", "3.16", "3.14", "3.18"], "correcta": 2},
+  {"categoria": "Fisica", "dificultad": "Facil", "pregunta": "¿Cual es la unidad de la fuerza?", "opciones": ["Watts", "Newtons", "Joules", "Pascal"], "correcta": 1},
+  {"categoria": "Quimica", "dificultad": "Facil", "pregunta": "¿Cual es el simbolo del Oro?", "opciones": ["Ag", "Fe", "Au", "Cu"], "correcta": 2},
+  {"categoria": "Biologia", "dificultad": "Facil", "pregunta": "¿Cual es el organo que bombea sangre?", "opciones": ["Pulmon", "Higado", "Corazon", "Riñon"], "correcta": 2},
+  {"categoria": "Historia", "dificultad": "Facil", "pregunta": "¿Quien descubrio America?", "opciones": ["Bolivar", "Colon", "Cortes", "Pizarro"], "correcta": 1},
+  {"categoria": "Geografia", "dificultad": "Facil", "pregunta": "¿Cual es el pais mas grande del mundo?", "opciones": ["China", "USA", "Rusia", "Brasil"], "correcta": 2},
+  {"categoria": "Tecnologia", "dificultad": "Facil", "pregunta": "¿Que significa CPU?", "opciones": ["Central Process Unit", "Core Power Unit", "Computer personal Unit", "Central Plate Unit"], "correcta": 0},
+  {"categoria": "Cultura General", "dificultad": "Facil", "pregunta": "¿Cuantos continentes existen?", "opciones": ["4", "5", "6", "7"], "correcta": 2}
+]
