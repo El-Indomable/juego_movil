@@ -1,11 +1,50 @@
 [
-  {"categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 12 + 15?", "opciones": ["25", "27", "29", "30"], "correcta": 1},
-  {"categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cual es el valor de Pi aproximado?", "opciones": ["3.12", "3.16", "3.14", "3.18"], "correcta": 2},
-  {"categoria": "Fisica", "dificultad": "Facil", "pregunta": "¿Cual es la unidad de la fuerza?", "opciones": ["Watts", "Newtons", "Joules", "Pascal"], "correcta": 1},
-  {"categoria": "Quimica", "dificultad": "Facil", "pregunta": "¿Cual es el simbolo del Oro?", "opciones": ["Ag", "Fe", "Au", "Cu"], "correcta": 2},
-  {"categoria": "Biologia", "dificultad": "Facil", "pregunta": "¿Cual es el organo que bombea sangre?", "opciones": ["Pulmon", "Higado", "Corazon", "Riñon"], "correcta": 2},
-  {"categoria": "Historia", "dificultad": "Facil", "pregunta": "¿Quien descubrio America?", "opciones": ["Bolivar", "Colon", "Cortes", "Pizarro"], "correcta": 1},
-  {"categoria": "Geografia", "dificultad": "Facil", "pregunta": "¿Cual es el pais mas grande del mundo?", "opciones": ["China", "USA", "Rusia", "Brasil"], "correcta": 2},
-  {"categoria": "Tecnologia", "dificultad": "Facil", "pregunta": "¿Que significa CPU?", "opciones": ["Central Process Unit", "Core Power Unit", "Computer personal Unit", "Central Plate Unit"], "correcta": 0},
-  {"categoria": "Cultura General", "dificultad": "Facil", "pregunta": "¿Cuantos continentes existen?", "opciones": ["4", "5", "6", "7"], "correcta": 2}
+  { "categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 5 + 7?", "opciones": ["10", "11", "12", "13"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 10 - 4?", "opciones": ["5", "6", "7", "8"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 3 x 3?", "opciones": ["6", "9", "12", "15"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cual es la mitad de 50?", "opciones": ["20", "25", "30", "35"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Facil", "pregunta": "¿Cuanto es 20 + 30?", "opciones": ["40", "50", "60", "70"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cuanto es 25 x 4?", "opciones": ["90", "100", "110", "120"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cuanto es 144 ÷ 12?", "opciones": ["10", "11", "12", "13"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cuanto es el 25% de 200?", "opciones": ["25", "40", "50", "75"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cual es la raiz cuadrada de 81?", "opciones": ["7", "8", "9", "10"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Medio", "pregunta": "¿Cuanto es 15 x 6?", "opciones": ["75", "80", "90", "95"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Dificil", "pregunta": "¿Cuanto es 7²?", "opciones": ["42", "49", "56", "64"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Dificil", "pregunta": "¿Cual es la solucion de x + 8 = 21?", "opciones": ["11", "12", "13", "14"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Dificil", "pregunta": "¿Cuanto es 3³?", "opciones": ["9", "18", "27", "81"], "correcta": 2 },
+  { "categoria": "Matematicas", "dificultad": "Dificil", "pregunta": "¿Cual es el valor de Pi (redondeado)?", "opciones": ["3.12", "3.14", "3.16", "3.18"], "correcta": 1 },
+  { "categoria": "Matematicas", "dificultad": "Dificil", "pregunta": "¿Cuantos grados tiene un circulo?", "opciones": ["180", "270", "360", "450"], "correcta": 2 },
+
+  { "categoria": "Fisica", "dificultad": "Facil", "pregunta": "¿Cual es la fuente de energia natural de la Tierra?", "opciones": ["La Luna", "El Sol", "Marte", "Las Estrellas"], "correcta": 1 },
+  { "categoria": "Fisica", "dificultad": "Facil", "pregunta": "¿Que atrae los objetos hacia el suelo?", "opciones": ["Viento", "Gravedad", "Magnetismo", "Calor"], "correcta": 1 },
+  { "categoria": "Fisica", "dificultad": "Medio", "pregunta": "¿Que instrumento mide la temperatura?", "opciones": ["Barometro", "Termometro", "Velocimetro", "Dinamometro"], "correcta": 1 },
+  { "categoria": "Fisica", "dificultad": "Medio", "pregunta": "¿Que tipo de energia posee un objeto en movimiento?", "opciones": ["Potencial", "Termica", "Cinetica", "Nuclear"], "correcta": 2 },
+  { "categoria": "Fisica", "dificultad": "Dificil", "pregunta": "¿Que unidad mide la potencia electrica?", "opciones": ["Joule", "Newton", "Watt", "Volt"], "correcta": 2 },
+  { "categoria": "Fisica", "dificultad": "Dificil", "pregunta": "¿Quien desarrollo la teoria de la relatividad?", "opciones": ["Newton", "Tesla", "Einstein", "Bohr"], "correcta": 2 },
+
+  { "categoria": "Quimica", "dificultad": "Facil", "pregunta": "¿Cual es el estado del agua a 100 grados?", "opciones": ["Solido", "Liquido", "Gaseoso", "Plasma"], "correcta": 2 },
+  { "categoria": "Quimica", "dificultad": "Medio", "pregunta": "¿Cual es el simbolo del Hierro?", "opciones": ["Hi", "Ir", "Fe", "He"], "correcta": 2 },
+  { "categoria": "Quimica", "dificultad": "Medio", "pregunta": "¿Que gas respiramos principalmente?", "opciones": ["Hidrogeno", "Nitrogeno", "Oxigeno", "Helio"], "correcta": 2 },
+  { "categoria": "Quimica", "dificultad": "Dificil", "pregunta": "¿Cual es la formula quimica del agua?", "opciones": ["H2O", "CO2", "O2", "NaCl"], "correcta": 0 },
+  { "categoria": "Quimica", "dificultad": "Dificil", "pregunta": "¿Que elemento tiene simbolo Na?", "opciones": ["Niquel", "Sodio", "Nitrogeno", "Neon"], "correcta": 1 },
+
+  { "categoria": "Biologia", "dificultad": "Facil", "pregunta": "¿Que animal ladra?", "opciones": ["Gato", "Perro", "Vaca", "Pajaro"], "correcta": 1 },
+  { "categoria": "Biologia", "dificultad": "Medio", "pregunta": "¿Cuantos pulmones tiene un ser humano?", "opciones": ["1", "2", "3", "4"], "correcta": 1 },
+  { "categoria": "Biologia", "dificultad": "Dificil", "pregunta": "¿Como se llaman los organismos que producen su propio alimento?", "opciones": ["Heterotrofos", "Autotrofos", "Omnivoros", "Carnivoros"], "correcta": 1 },
+
+  { "categoria": "Historia", "dificultad": "Facil", "pregunta": "¿En que pais vives actualmente?", "opciones": ["Peru", "Bolivia", "Chile", "Argentina"], "correcta": 1 },
+  { "categoria": "Historia", "dificultad": "Medio", "pregunta": "¿Quien libero Bolivia?", "opciones": ["Sucre", "Belzu", "Montes", "Santa Cruz"], "correcta": 0 },
+  { "categoria": "Historia", "dificultad": "Dificil", "pregunta": "¿Quien fue el primer emperador romano?", "opciones": ["Julio Cesar", "Augusto", "Neron", "Trajano"], "correcta": 1 },
+
+  { "categoria": "Geografia", "dificultad": "Facil", "pregunta": "¿Cual es el color del cielo?", "opciones": ["Verde", "Azul", "Rojo", "Amarillo"], "correcta": 1 },
+  { "categoria": "Geografia", "dificultad": "Medio", "pregunta": "¿Cual es la capital de Canada?", "opciones": ["Toronto", "Ottawa", "Montreal", "Vancouver"], "correcta": 1 },
+  { "categoria": "Geografia", "dificultad": "Dificil", "pregunta": "¿Cual es el desierto mas grande del mundo?", "opciones": ["Sahara", "Gobi", "Arabigo", "Kalahari"], "correcta": 0 },
+
+  { "categoria": "Tecnologia", "dificultad": "Facil", "pregunta": "¿Cual es un buscador de internet?", "opciones": ["Google", "Facebook", "WhatsApp", "Instagram"], "correcta": 0 },
+  { "categoria": "Tecnologia", "dificultad": "Medio", "pregunta": "¿Que significa GPU?", "opciones": ["Graphics Processing Unit", "General Process Unit", "Graphic Power Unit", "Global Processing Unit"], "correcta": 0 },
+  { "categoria": "Tecnologia", "dificultad": "Dificil", "pregunta": "¿Que significa URL?", "opciones": ["Uniform Resource Locator", "Universal Resource Link", "Unified Route Link", "Universal Route Locator"], "correcta": 0 },
+
+  { "categoria": "Cultura General", "dificultad": "Facil", "pregunta": "¿Cuantos colores tiene un semaforo?", "opciones": ["2", "3", "4", "5"], "correcta": 1 },
+  { "categoria": "Cultura General", "dificultad": "Medio", "pregunta": "¿Cuantos dias tiene un año bisiesto?", "opciones": ["365", "366", "364", "367"], "correcta": 1 },
+  { "categoria": "Cultura General", "dificultad": "Dificil", "pregunta": "¿Que pais gano el Mundial de Futbol 2022?", "opciones": ["Brasil", "Francia", "Argentina", "Alemania"], "correcta": 2 }
 ]

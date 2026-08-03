@@ -21,7 +21,7 @@ class StationSelectionScreen(game: JuegoFinal, private val station: Station) : B
         when (station.type) {
             StationType.ARMA -> {
                 table.add(Label("CAMBIAR ARMA", game.skin)).padBottom(15f).row()
-                val weapons = listOf(Weapon.rifle(), Weapon.escopeta(), Weapon.laser(), Weapon.pistolaBasica())
+                val weapons = listOf(Weapon.rifle(), Weapon.escopeta(), Weapon.laser(), Weapon.pistolaBasica(), Weapon.espadaCaos())
                 for (w in weapons) {
                     val btn = TextButton(w.name, game.skin)
                     btn.addListener(object : ClickListener() {
@@ -34,13 +34,14 @@ class StationSelectionScreen(game: JuegoFinal, private val station: Station) : B
                 }
             }
             StationType.PERSONAJE -> {
-                table.add(Label("SELECCIONA SKIN (GRATIS)", game.skin)).padBottom(15f).row()
-                for (c in CharacterClass.entries) {
+                table.add(Label("SELECCIONA PERSONAJE", game.skin)).padBottom(15f).row()
+                val characters = CharacterClass.entries
+                for (c in characters) {
                     val btn = TextButton(c.name, game.skin)
                     btn.addListener(object : ClickListener() {
                         override fun clicked(event: InputEvent?, x: Float, y: Float) {
                             GameState.pendingCharacterReward = c
-                            game.screen = GameScreen(game)
+                            game.screen = QuestionScreen(game, targetStation = station)
                         }
                     })
                     table.add(btn).width(250f).height(40f).pad(3f).row()
